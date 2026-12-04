@@ -30,7 +30,7 @@ dot() {
   case "$1" in
     apply|update)
       source ~/.zshrc
-      echo "⚡ ~/.zshrc rechargé."
+      echo "⚡ ~/.zshrc reloaded."
       ;;
   esac
 }

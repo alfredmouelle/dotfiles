@@ -5,7 +5,7 @@ Personal macOS setup managed with [chezmoi](https://www.chezmoi.io/).
 ## Stack
 
 - **Terminal & shell**: Ghostty (GeistMono Nerd Font), Zsh, and runtimes (`fnm`, `bun`, `pnpm` via corepack).
-- **Git & editors**: Delta diff pager, Vim (`.vimrc`), and Zed.
+- **Git & editors**: Delta diff pager, lazygit, Vim (`.vimrc`), Zed, and Sublime Text.
 - **AI agents**: Shared skills and configurations in `~/.agents/` symlinked for Claude Code and Codex.
 
 ## Install on a fresh Mac
@@ -19,7 +19,7 @@ brew install chezmoi
 chezmoi init --apply alfredmouelle
 ```
 
-The bootstrap script installs packages from `Brewfile`, sets up Node with `fnm`, installs Bun, links agent configs, and sets up `~/Developer`.
+The bootstrap script installs packages from `Brewfile`, sets up Node with `fnm`, installs Bun, links Codex skills, and sets up `~/Developer`.
 
 Codex rewrites `~/.codex/config.toml`, so it stays untracked. Set this line in it by hand so the `prompt` rules in `~/.codex/rules/guard.rules` ask before running:
 

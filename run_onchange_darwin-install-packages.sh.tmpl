@@ -65,17 +65,10 @@ if ! command -v claude >/dev/null 2>&1; then
     curl -fsSL https://claude.ai/install.sh | bash
 fi
 
-# Link AI agent configurations to the shared source (~/.agents)
-echo "==> Linking AI agent configurations..."
-mkdir -p "$HOME/.claude" "$HOME/.codex/skills"
+# Link each shared skill (~/.agents/skills) into Codex
+echo "==> Linking Codex skills..."
+mkdir -p "$HOME/.codex/skills"
 
-# Claude Code
-ensure_symlink "$HOME/.agents/AGENTS.md" "$HOME/.claude/CLAUDE.md"
-ensure_symlink "$HOME/.agents/docs"      "$HOME/.claude/docs"
-ensure_symlink "$HOME/.agents/skills"    "$HOME/.claude/skills"
-
-# Codex
-ensure_symlink "$HOME/.agents/AGENTS.md" "$HOME/.codex/AGENTS.md"
 # Skills list hash: {{ glob (joinPath .chezmoi.sourceDir "dot_agents/skills/*") | join " " | sha256sum }}
 for link in "$HOME/.codex/skills"/*; do
     if [[ -L "$link" && ! -e "$link" && "$(readlink "$link")" == "$HOME/.agents/skills/"* ]]; then
