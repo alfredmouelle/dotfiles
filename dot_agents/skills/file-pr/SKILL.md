@@ -44,6 +44,6 @@ Open with the problem in plain words, drawn from the user's original prompt, the
 
 ## 5. File
 
-Scan the title, description, quotes, and attachments for secrets and private details; stop and report any you find. Open a ready-for-review PR so review bots run. If `gh pr create` fails because the GraphQL rate limit is used up, open it through REST: `gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`. The PR body carries the whole message: add a PR comment only when the user's request needs one. When the user also asked to babysit the PR, continue with the `babysit-pr` skill.
+Scan the title, description, quotes, and attachments for secrets and private details; stop and report any you find. Open a ready-for-review PR so review bots run. If `gh pr create` fails because the GraphQL rate limit is used up, open it through REST: `gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`. The PR body carries the whole message: add a PR comment only when the user's request needs one.
 
 **Done when:** the PR is open and its URL is reported.

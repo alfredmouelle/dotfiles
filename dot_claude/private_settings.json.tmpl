@@ -20,7 +20,6 @@
       "Read(./**/*.pem)",
       "Read(~/.ssh/**)",
       "Read(~/.aws/**)",
-      "Read(~/.zshrc.local)",
       "Read(~/.npmrc)",
       "Read(~/.npmrc.local)",
       "Read(~/Library/Preferences/pnpm/auth.ini)"
@@ -55,7 +54,6 @@
     }
   },
   "effortLevel": "medium",
-  "autoCompactWindow": 475000,
   "tui": "fullscreen",
   "voice": {
     "enabled": true,
@@ -74,12 +72,11 @@
   "hooks": {
     "SessionStart": [
       {
-        "matcher": "*",
         "hooks": [
           {
             "type": "command",
-            "command": "bash '{{ .chezmoi.homeDir }}/.claude/hooks/herdr-agent-state.sh' session",
-            "timeout": 10
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
