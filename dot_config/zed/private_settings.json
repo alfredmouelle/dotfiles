@@ -6,6 +6,15 @@
   "diff_view_style": "unified",
   "cli_default_open_behavior": "new_window",
   "base_keymap": "VSCode",
+  "auto_install_extensions": {
+    "biome": true,
+    "dockerfile": true,
+    "git-firefly": true,
+    "html": true,
+    "make": true,
+    "symbols": true,
+    "tokyo-night": true,
+  },
   "icon_theme": "Symbols Icon Theme",
   "theme": {
     "mode": "system",

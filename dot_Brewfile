@@ -11,3 +11,6 @@ brew "bat"
 # Terminal & Fonts
 cask "font-geist-mono-nerd-font"
 cask "ghostty"
+
+# Editors
+cask "sublime-text"

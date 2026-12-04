@@ -1,0 +1,27 @@
+typeset -U path
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+export HOMEBREW_NO_AUTO_UPDATE=1
+
+# JetBrains Toolbox
+path+=("$HOME/Library/Application Support/JetBrains/Toolbox/scripts")
+
+# OrbStack
+source ~/.orbstack/shell/init.zsh 2>/dev/null || :
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+
+# pnpm
+export PNPM_HOME="$HOME/Library/pnpm"
+
+path=(
+  "$HOME/.local/share/fnm/aliases/default/bin"
+  /opt/homebrew/share/google-cloud-sdk/bin(N)
+  "$PNPM_HOME/bin"
+  "$BUN_INSTALL/bin"
+  "$HOME/.local/bin"
+  $path
+)
+
+[ -f ~/.zprofile.local ] && source ~/.zprofile.local
