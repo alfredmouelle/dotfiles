@@ -1,0 +1,35 @@
+[
+	{ "keys": ["super+1"], "command": "toggle_side_bar" },
+	{ "keys": ["alt+1"], "command": "focus_group", "args": { "group": 0 } },
+	{ "keys": ["alt+2"], "command": "focus_group", "args": { "group": 1 } },
+	{ "keys": ["alt+3"], "command": "focus_group", "args": { "group": 2 } },
+
+	{ "keys": ["ctrl+o"], "command": "show_overlay", "args": { "overlay": "goto", "show_files": true } },
+	{ "keys": ["ctrl+p"], "command": "show_overlay", "args": { "overlay": "command_palette" } },
+	{ "keys": ["ctrl+r"], "command": "show_overlay", "args": { "overlay": "goto", "text": "@" } },
+	{ "keys": ["ctrl+n"], "command": "new_file" },
+	{ "keys": ["ctrl+q"], "command": "close" },
+	{ "keys": ["ctrl+shift+q"], "command": "close_all" },
+	{ "keys": ["ctrl+shift+o"], "command": "open_dir", "args": { "dir": "$file_path", "file": "$file_name" } },
+	{ "keys": ["ctrl+alt+o"], "command": "reveal_in_side_bar" },
+	{ "keys": ["alt+p"], "command": "reveal_in_side_bar" },
+
+	{ "keys": ["ctrl+y"], "command": "run_macro_file", "args": { "file": "res://Packages/Default/Delete Line.sublime-macro" } },
+	{ "keys": ["ctrl+d"], "command": "duplicate_line" },
+	{ "keys": ["shift+alt+up"], "command": "swap_line_up" },
+	{ "keys": ["shift+alt+down"], "command": "swap_line_down" },
+	{ "keys": ["alt+up"], "command": "lsp_expand_selection", "args": { "fallback": true } },
+	{ "keys": ["alt+down"], "command": "soft_undo" },
+	{ "keys": ["ctrl+alt+u"], "command": "soft_redo" },
+	{ "keys": ["alt+j"], "command": "find_under_expand" },
+	{ "keys": ["alt+d"], "command": "find_all_under" },
+	{ "keys": ["ctrl+."], "command": "toggle_comment", "args": { "block": false } },
+	{ "keys": ["ctrl+shift+."], "command": "toggle_comment", "args": { "block": true } },
+	{ "keys": ["ctrl+alt+super+0"], "command": "reset_font_size" },
+
+	{ "keys": ["ctrl+shift+alt+l"], "command": "lsp_format_document" },
+	{ "keys": ["ctrl+alt+l"], "command": "lsp_format_document_range" },
+	{ "keys": ["alt+o"], "command": "lsp_code_actions", "args": { "only_kinds": ["source.organizeImports"] } },
+	{ "keys": ["ctrl+alt+i"], "command": "lsp_code_actions", "args": { "only_kinds": ["source.organizeImports"] } },
+	{ "keys": ["super+shift+i"], "command": "lsp_code_actions", "args": { "only_kinds": ["source.addMissingImports"] } }
+]
