@@ -1,3 +1,3 @@
 - **Package tooling**: Follow the lockfile's package manager, defaulting to `pnpm`; use its one-off runner (`pnpm dlx`).
-- **Verification**: After code changes, run `package.json` typecheck/lint scripts (`pnpm typecheck`, `pnpm check`); use its auto-fix script for lint fixes (`pnpm check:write` with Biome).
+- **Verification**: Run checks through `package.json` scripts; apply lint and format fixes with its auto-fix script.
 - **Runtime**: Assume the main checkout's dev server is running; leave it untouched.
