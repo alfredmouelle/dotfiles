@@ -1,4 +1,8 @@
 {
+{{- $local := joinPath .chezmoi.homeDir ".zed-settings.local.json" }}
+{{- if stat $local }}
+{{ include $local | trimSuffix "\n" }}
+{{- end }}
   "markdown_preview": {
     "font_family": "Geist",
   },
@@ -24,11 +28,13 @@
   "autosave": "on_focus_change",
   "hover_popover_enabled": false,
   "hover_popover_delay": 2500,
-  "ui_font_size": 16,
-  "buffer_font_size": 16,
+  "ui_font_size": 18,
+  "buffer_font_size": 22,
   "buffer_font_family": "GeistMono Nerd Font Mono",
   "buffer_font_weight": 500,
-  "buffer_line_height": "comfortable",
+  "buffer_line_height": {
+    "custom": 2.5,
+  },
   "tab_size": 2,
   "wrap_guides": [],
   "show_whitespaces": "trailing",
@@ -61,6 +67,9 @@
   },
   "terminal": {
     "dock": "right",
+    "line_height": {
+      "custom": 1.5,
+    },
   },
   "use_expand_selection_by_subwords": true,
   "telemetry": {

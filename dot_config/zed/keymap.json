@@ -5,9 +5,33 @@
       "cmd-o": "file_finder::Toggle",
       "alt-t": "terminal_panel::Toggle",
 
+      "cmd-1": "workspace::ToggleLeftDock",
       "alt-1": ["workspace::ActivatePane", 0],
       "alt-2": ["workspace::ActivatePane", 1],
       "alt-3": ["workspace::ActivatePane", 2],
+
+      "ctrl-o": "file_finder::Toggle",
+      "ctrl-p": "command_palette::Toggle",
+      "ctrl-r": "outline::Toggle",
+      "ctrl-n": "workspace::NewFile",
+      "ctrl-q": "pane::CloseActiveItem",
+      "ctrl-shift-q": "pane::CloseAllItems",
+      "ctrl-alt-o": "pane::RevealInProjectPanel",
+      "alt-p": "pane::RevealInProjectPanel",
+      "ctrl-alt-cmd-0": "zed::ResetBufferFontSize",
+    },
+  },
+  {
+    "context": "FileFinder || (FileFinder > Picker > Editor)",
+    "bindings": {
+      "ctrl-o": "menu::SelectNext",
+    },
+  },
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-p": "command_palette::Toggle",
+      "ctrl-n": "workspace::NewFile",
     },
   },
   {
@@ -19,6 +43,21 @@
       "alt-z": "editor::ToggleSoftWrap",
       "ctrl-shift-alt-l": "editor::Format",
       "ctrl-bracketleft": "pane::TogglePinTab",
+
+      "ctrl-shift-o": "editor::RevealInFileManager",
+      "ctrl-y": "editor::DeleteLine",
+      "alt-shift-up": "editor::MoveLineUp",
+      "alt-shift-down": "editor::MoveLineDown",
+      "alt-up": "editor::SelectLargerSyntaxNode",
+      "alt-down": "editor::SelectSmallerSyntaxNode",
+      "ctrl-alt-u": "editor::RedoSelection",
+      "alt-j": "editor::SelectNext",
+      "alt-d": "editor::SelectAllMatches",
+      "ctrl-.": "editor::ToggleComments",
+      "ctrl-shift-.": "editor::ToggleBlockComments",
+      "ctrl-alt-l": "editor::FormatSelections",
+      "alt-o": "editor::OrganizeImports",
+      "ctrl-alt-i": "editor::OrganizeImports",
     },
   },
 ]
