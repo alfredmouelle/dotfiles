@@ -8,12 +8,12 @@
 - **Dependencies**: Ask before adding. Pin exact versions with ecosystem syntax, including git refs, CI actions, and container images (commit SHA, exact tag, or digest).
 - **Checks**: Run the project's typecheck, lint, and **affected tests** (the tests the change can break). The full suite belongs to the pre-push hook or CI; where neither runs it, run it once, at the end. Build only for what checks cannot exercise, such as bundler/build configuration or production-only behavior.
 - **Git**: Prefer rebase, fast-forward, or squash; preserve attribution. Merge commits only when repository policy rules out all three.
+- **Attribution**: Credit commits and artifacts to me alone: no `Co-Authored-By` trailer or generator notice.
 
 - **Punctuation**: Replace em dashes with commas, colons, parentheses, or periods.
-- **Attribution**: Credit commits and artifacts to me alone: no `Co-Authored-By` trailer or generator notice.
+- **Jargon**: In any language, keep technical terms in English, as working developers say them (smoke test, pull request, feature flag).
 - **Comments**: Preserve existing comments; add only linter directives, license headers, or shebangs.
 - **Code language**: English throughout: code, enum values/states, URL paths, database tables/columns, file/branch names, commit messages, and PR titles/bodies. Other languages only in translated UI strings. Use the project's glossary for domain translations when available.
-- **Jargon**: In any language, keep technical terms in English, as working developers say them (smoke test, pull request, feature flag).
 - **Test data**: Every field and text must be neutral and realistic for domain users; use reserved email domains such as `example.com`.
 
 Read and apply:
