@@ -13,6 +13,7 @@
 - **Attribution**: Credit commits and artifacts to me alone: no `Co-Authored-By` trailer or generator notice.
 - **Comments**: Preserve existing comments; add only linter directives, license headers, or shebangs.
 - **Code language**: English throughout: code, enum values/states, URL paths, database tables/columns, file/branch names, commit messages, and PR titles/bodies. Other languages only in translated UI strings. Use the project's glossary for domain translations when available.
+- **Jargon**: In any language, keep technical terms in English, as working developers say them (smoke test, pull request, feature flag).
 - **Test data**: Every field and text must be neutral and realistic for domain users; use reserved email domains such as `example.com`.
 
 Read and apply:
