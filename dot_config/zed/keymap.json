@@ -4,10 +4,9 @@
     "bindings": {
       "alt-t": "terminal_panel::Toggle",
 
-      "cmd-1": "workspace::ToggleLeftDock",
-      "alt-1": ["workspace::ActivatePane", 0],
-      "alt-2": ["workspace::ActivatePane", 1],
-      "alt-3": ["workspace::ActivatePane", 2],
+      "alt-1": "project_panel::Toggle",
+      "alt-2": "git_panel::Toggle",
+      "alt-3": "git_graph::Open",
 
       "ctrl-o": "file_finder::Toggle",
       "ctrl-p": "command_palette::Toggle",

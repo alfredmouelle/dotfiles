@@ -1,47 +1,54 @@
 {
   "editor": {
-    "font": "Geist Mono Nerd Font Mono",
+    "font": "GeistMono Nerd Font Mono",
     "size": 20,
-    "lineHeight": 1.7,
+    "lineHeight": 2,
     "fontWeight": 500,
     "fontLigatures": true,
+    "httpResponseBeside": true,
     "tabWidth": 2,
-    "wordWrap": false,
-    "wholeLines": false,
+    "maxTabs": 10,
+    "autoSave": "onFocusChange",
+    "startupView": "newFile",
     "markUnsavedChanges": true,
     "smoothCaretMovement": "snappy",
-    "autoSave": "onFocusChange",
-    "smoothScrolling": true,
-    "minimap": false,
-    "stickyScroll": true,
     "renderWhitespace": "trailing",
-    "wheelZoom": true,
-    "maxTabs": 10,
-    "defaultLanguage": "typescript",
-    "diffInline": true
+    "diffInline": true,
+    "fullTabNames": false,
+    "newFileOnDoubleClick": true
   },
   "ui": {
+    "font": "Geist",
     "size": 13,
     "zoom": 125,
-    "fontWeight": 500,
-    "font": "Geist"
+    "fontWeight": 500
+  },
+  "tree": {
+    "confirmDragAndDrop": false,
+    "autoReveal": false
+  },
+  "markdown": {
+    "font": "GeistMono Nerd Font Mono"
   },
   "terminal": {
     "enabled": true,
+    "font": "GeistMono Nerd Font Mono",
     "size": 14,
     "lineHeight": 1.5,
-    "position": "right",
-    "font": "GeistMono Nerd Font Mono",
-    "fontWeight": 500
+    "fontWeight": 500,
+    "copyOnSelect": true,
+    "position": "right"
   },
   "git": {
     "enabled": true,
     "autoFetch": true,
-    "inlineBlame": true,
-    "stagingArea": true
+    "commitTree": true,
+    "stagingArea": true,
+    "openWorktree": "newWindow"
   },
   "remote": {
-    "enabled": true
+    "enabled": true,
+    "gitIdentity": true
   },
   "keyboard": {
     "keymap": "vscode",
@@ -61,7 +68,6 @@
       "copyLinesDown": [
         "ctrl+d"
       ],
-      "copyLinesUp": [],
       "cursorRedo": [
         "ctrl+alt+u"
       ],
@@ -95,7 +101,6 @@
         "ctrl+shift+g ctrl+p"
       ],
       "gitShowLog": [
-        "cmd+3",
         "alt+3"
       ],
       "goToSymbol": [
@@ -140,13 +145,10 @@
         "ctrl+p"
       ],
       "showCommit": [
-        "ctrl+shift+g",
-        "cmd+2",
         "alt+2"
       ],
       "showFiles": [
         "shift+cmd+e",
-        "cmd+1",
         "alt+1"
       ],
       "shrinkSelection": [
@@ -170,11 +172,10 @@
         "ctrl+["
       ],
       "toggleSidebar": [
-        "cmd+b",
-        "cmd+1",
-        "cmd+2",
-        "alt+1",
-        "alt+2"
+        "cmd+b"
+      ],
+      "toggleStatusBar": [
+        "ctrl+cmd+b"
       ],
       "toggleTerminal": [
         "ctrl+`",
@@ -182,27 +183,20 @@
       ]
     }
   },
+  "format": {
+    "onSave": true,
+    "fixOnSave": true
+  },
+  "files": {
+    "trimTrailingWhitespace": true,
+    "insertFinalNewline": true
+  },
   "lsp": {
     "enabled": true
   },
   "plugins": {
     "enabled": true
   },
-  "darkTheme": "veil-night",
   "theme": "auto",
-  "markdown": {
-    "font": "Geist"
-  },
-  "tree": {
-    "autoReveal": false,
-    "confirmDragAndDrop": false
-  },
-  "files": {
-    "trimTrailingWhitespace": true,
-    "insertFinalNewline": true
-  },
-  "format": {
-    "onSave": true,
-    "fixOnSave": true
-  }
+  "darkTheme": "veil-night"
 }
