@@ -2,7 +2,6 @@
   {
     "context": "Workspace",
     "bindings": {
-      "cmd-o": "file_finder::Toggle",
       "alt-t": "terminal_panel::Toggle",
 
       "cmd-1": "workspace::ToggleLeftDock",
