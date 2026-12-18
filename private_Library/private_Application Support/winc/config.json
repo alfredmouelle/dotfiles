@@ -1,0 +1,208 @@
+{
+  "editor": {
+    "font": "Geist Mono Nerd Font Mono",
+    "size": 20,
+    "lineHeight": 1.7,
+    "fontWeight": 500,
+    "fontLigatures": true,
+    "tabWidth": 2,
+    "wordWrap": false,
+    "wholeLines": false,
+    "markUnsavedChanges": true,
+    "smoothCaretMovement": "snappy",
+    "autoSave": "onFocusChange",
+    "smoothScrolling": true,
+    "minimap": false,
+    "stickyScroll": true,
+    "renderWhitespace": "trailing",
+    "wheelZoom": true,
+    "maxTabs": 10,
+    "defaultLanguage": "typescript",
+    "diffInline": true
+  },
+  "ui": {
+    "size": 13,
+    "zoom": 125,
+    "fontWeight": 500,
+    "font": "Geist"
+  },
+  "terminal": {
+    "enabled": true,
+    "size": 14,
+    "lineHeight": 1.5,
+    "position": "right",
+    "font": "GeistMono Nerd Font Mono",
+    "fontWeight": 500
+  },
+  "git": {
+    "enabled": true,
+    "autoFetch": true,
+    "inlineBlame": true,
+    "stagingArea": true
+  },
+  "remote": {
+    "enabled": true
+  },
+  "keyboard": {
+    "keymap": "vscode",
+    "shortcuts": {
+      "addNextOccurrence": [
+        "cmd+d",
+        "alt+j"
+      ],
+      "closeAllTabs": [
+        "cmd+k cmd+w",
+        "ctrl+shift+q"
+      ],
+      "closeTab": [
+        "cmd+w",
+        "ctrl+q"
+      ],
+      "copyLinesDown": [
+        "ctrl+d"
+      ],
+      "copyLinesUp": [],
+      "cursorRedo": [
+        "ctrl+alt+u"
+      ],
+      "deleteLine": [
+        "shift+cmd+k",
+        "ctrl+y"
+      ],
+      "expandSelection": [
+        "ctrl+shift+cmd+right",
+        "ctrl+shift+right",
+        "alt+up"
+      ],
+      "fix": [
+        "alt+/"
+      ],
+      "format": [
+        "shift+alt+f",
+        "ctrl+shift+alt+l"
+      ],
+      "formatSelection": [
+        "cmd+k cmd+f",
+        "ctrl+alt+l"
+      ],
+      "gitFetch": [
+        "ctrl+shift+g f"
+      ],
+      "gitNewBranch": [
+        "ctrl+shift+g n"
+      ],
+      "gitPush": [
+        "ctrl+shift+g ctrl+p"
+      ],
+      "gitShowLog": [
+        "cmd+3",
+        "alt+3"
+      ],
+      "goToSymbol": [
+        "shift+cmd+o",
+        "ctrl+r"
+      ],
+      "jumpToBracket": [
+        "ctrl+m"
+      ],
+      "moveLinesDown": [
+        "shift+alt+down"
+      ],
+      "moveLinesUp": [
+        "shift+alt+up"
+      ],
+      "newFile": [
+        "cmd+n",
+        "ctrl+n"
+      ],
+      "quickOpen": [
+        "cmd+p",
+        "ctrl+o"
+      ],
+      "resetFontSize": [
+        "ctrl+alt+cmd+0"
+      ],
+      "revealActiveInTree": [
+        "alt+p",
+        "ctrl+alt+o"
+      ],
+      "revealInFinder": [
+        "alt+cmd+r",
+        "ctrl+shift+o"
+      ],
+      "selectAllOccurrences": [
+        "shift+cmd+l",
+        "alt+d"
+      ],
+      "showCommands": [
+        "shift+cmd+p",
+        "f1",
+        "ctrl+p"
+      ],
+      "showCommit": [
+        "ctrl+shift+g",
+        "cmd+2",
+        "alt+2"
+      ],
+      "showFiles": [
+        "shift+cmd+e",
+        "cmd+1",
+        "alt+1"
+      ],
+      "shrinkSelection": [
+        "ctrl+shift+cmd+left",
+        "ctrl+shift+left",
+        "alt+down"
+      ],
+      "switchTabBack": [
+        "ctrl+shift+tab",
+        "ctrl+shift+e"
+      ],
+      "toggleBlockComment": [
+        "shift+alt+a",
+        "ctrl+shift+."
+      ],
+      "toggleComment": [
+        "cmd+/",
+        "ctrl+."
+      ],
+      "togglePinTab": [
+        "ctrl+["
+      ],
+      "toggleSidebar": [
+        "cmd+b",
+        "cmd+1",
+        "cmd+2",
+        "alt+1",
+        "alt+2"
+      ],
+      "toggleTerminal": [
+        "ctrl+`",
+        "alt+t"
+      ]
+    }
+  },
+  "lsp": {
+    "enabled": true
+  },
+  "plugins": {
+    "enabled": true
+  },
+  "darkTheme": "veil-night",
+  "theme": "auto",
+  "markdown": {
+    "font": "Geist"
+  },
+  "tree": {
+    "autoReveal": false,
+    "confirmDragAndDrop": false
+  },
+  "files": {
+    "trimTrailingWhitespace": true,
+    "insertFinalNewline": true
+  },
+  "format": {
+    "onSave": true,
+    "fixOnSave": true
+  }
+}

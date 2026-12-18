@@ -5,7 +5,7 @@ Personal macOS setup managed with [chezmoi](https://www.chezmoi.io/).
 ## Stack
 
 - **Terminal & shell**: Ghostty (GeistMono Nerd Font), Zsh, and runtimes (`fnm`, `bun`, `pnpm` via corepack).
-- **Git & editors**: Delta diff pager, lazygit, Vim (`.vimrc`), Zed, and Sublime Text.
+- **Git & editors**: Delta diff pager, lazygit, Vim (`.vimrc`), Winc, Zed, and Sublime Text.
 - **AI agents**: Shared skills and configurations in `~/.agents/` symlinked for Claude Code and Codex.
 
 ## Install on a fresh Mac
