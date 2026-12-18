@@ -34,6 +34,7 @@
     "enabled": true,
     "font": "GeistMono Nerd Font Mono",
     "size": 14,
+    "lineHeight": 1.5,
     "fontWeight": 500,
     "copyOnSelect": true,
     "position": "right"
@@ -41,6 +42,7 @@
   "git": {
     "enabled": true,
     "autoFetch": true,
+    "commitTree": true,
     "stagingArea": true,
     "openWorktree": "newWindow"
   },
@@ -165,6 +167,9 @@
       "toggleComment": [
         "cmd+/",
         "ctrl+."
+      ],
+      "togglePinTab": [
+        "ctrl+["
       ],
       "toggleSidebar": [
         "cmd+b"
